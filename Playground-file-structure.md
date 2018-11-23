@@ -30,3 +30,5 @@ As its name suggests this file is used to store all Playground settings. The fol
   "secret_headers": {}
 }
 ```
+
+Because we want to keep security in mind we differentiate between *public* and *secret* headers. The values of public headers will directly be stored as plain-text inside the file. Values of secret headers, on the other hand, are safely stored in the iOS keychain.
