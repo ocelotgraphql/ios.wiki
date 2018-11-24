@@ -30,7 +30,7 @@ You may add any of these **optional fields**:
 
 | Field | Type | Description |
 | --- | --- | --- |
-| `additional_headers` | `Object` | Additional HTTP headers sent with each request |
+| `additional_headers` | `Object` | Additional HTTP headers <br> (`Content-Type` & `Accept` are already provided by the app) |
 
 ## Authentication
 
