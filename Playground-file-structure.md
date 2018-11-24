@@ -34,4 +34,4 @@ You may add any of these **optional fields**:
 
 ## Authentication
 
-Almost every API requires some sort of authentication. We recommend that you **don't add authentication headers** to the `additional_headers` field as its values are stored as plain text inside `settings.json`. Use *Ocelot*s accounts feature instead, which will be explained on a separate Wiki page.
+Almost every API requires some sort of authentication. We recommend that you **don't add authentication headers** to the `additional_headers` field as their values would be stored as plain text inside `settings.json`. Use *Ocelot*s accounts feature instead, which will be explained on a separate Wiki page.
