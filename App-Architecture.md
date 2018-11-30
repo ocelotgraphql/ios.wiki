@@ -13,7 +13,7 @@ The code-base is split into several frameworks (features or shared code), and on
   </tr>
   <tr>
     <th>Features</th>
-    <td>Playground, PlaygroundUI PlaygroundBrowserUI</td>
+    <td>Playground, PlaygroundUI, PlaygroundBrowserUI</td>
   </tr>
 </table>
 
